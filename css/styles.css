@@ -1,0 +1,344 @@
+body,
+ul,
+li,
+h1,
+h2,
+a {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #923131;
+
+    padding: 20px;
+    max-width: 100%;
+
+    text-align: center;
+    position: sticky;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+header h1 {
+    color: white;
+    border-radius: 36px;
+    border-style: solid;
+    border-color: white;
+
+    display: inline;
+    padding: 6px 12px;
+}
+
+.custom {
+    color: brown;
+}
+
+.banner {
+    position: relative;
+}
+
+.banner img {
+    max-width: 100%;
+}
+
+.banner .welcome {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+
+    color: white;
+    padding: 20px;
+}
+
+.banner h2 {
+    font-size: 70px;
+}
+
+.banner h2 span {
+    font-size: 1.3em;
+    font-style: italic;
+}
+
+.main-nav {
+    background-color: #F0AC3F;
+    padding: 20px;
+    position: sticky;
+    top: 77px;
+    z-index: 1;
+}
+
+.main-nav ul {
+    white-space: nowrap;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+
+}
+
+.main-nav li {
+    box-sizing: border-box;
+    width: 25%;
+    display: inline-block;
+    font-size: 24px;
+}
+
+.main-nav li a {
+    box-sizing: border-box;
+
+}
+
+.main-nav li:first-child {
+    border: 3px solid #049CD8;
+    border-radius: 20px;
+
+    padding: 7px;
+    background-color: rgb(243, 241, 222);
+}
+
+.main-nav li a {
+    text-decoration: none;
+    color: #4b4b4b;
+}
+
+.main-nav li a:hover {
+    text-decoration: underline;
+}
+
+.main-nav li a.join {
+    color: #F63232
+}
+
+main {
+    max-width: 100%;
+    width: 100%;
+    margin: 80px auto;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+article h2 {
+    color: #F63232;
+    font-size: 48px;
+}
+
+article p {
+    line-height: 2em;
+    color: #4b4b4b;
+}
+
+article p::first-line {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.images {
+    text-align: center;
+    margin: 20px 0;
+    white-space: nowrap;
+    box-sizing: border-box;
+}
+
+.images li {
+    display: inline-block;
+    width: 40%;
+    margin: 2%;
+
+}
+
+.images li img {
+    max-width: 100%;
+    width: auto;
+
+}
+
+.images li:hover {
+    position: relative;
+    top: -4px;
+}
+
+
+section.join {
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 60px 20px;
+    color: #4b4b4b;
+}
+
+.join h2 {
+    font-size: 36px;
+}
+
+form input {
+    margin: 20px 0;
+    padding: 10px 20px;
+    font-size: 24px;
+    border-radius: 28px;
+    border: 4px solid white;
+}
+
+form input:focus {
+    border-color: rgb(121, 121, 19);
+    outline: none;
+}
+
+form input:valid {
+    border-color: rgb(16, 122, 78);
+    outline: none;
+}
+
+footer {
+    background-color: #F63232;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+p::selection {
+    background-color: #F63232;
+    color: white;
+}
+
+@media screen and (max-width : 1400px) {
+    .banner h2 {
+        font-size: 40px;
+    }
+
+    .main-nav li {
+        width: 25%;
+        display: inline-block;
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width : 1200px) {
+
+    .banner h2 {
+        font-size: 30px;
+    }
+
+    .images {
+        margin: 10px auto;
+        box-sizing: border-box;
+    }
+
+    .images li {
+        margin: 3% 0;
+        display: block;
+        width: 100%;
+    }
+
+    .images li img {
+        max-width: 100%;
+    }
+
+
+
+    .main-nav ul {
+        white-space: wrap;
+        text-align: left;
+    }
+
+    .main-nav ul li {
+        text-align: center;
+        margin: 20px;
+    }
+}
+
+
+@media screen and (max-width : 800px) {
+
+
+    header {
+        padding: 20px;
+        position: static;
+    }
+
+    .main-nav {
+        padding: 10px;
+        top: 0px;
+        margin: 0px 0px;
+    }
+
+
+    .main-nav li a {
+        display: inline-block;
+        font-size: 20px;
+    }
+
+    .banner .welcome {
+        background-color: red;
+        color: white;
+        padding: 20px;
+        position: relative;
+        top: 0px;
+        left: 0;
+    }
+
+    .banner h2 br {
+        display: none;
+    }
+
+    .banner h2 {
+        font-size: 20px;
+    }
+
+    .banner h2 span {
+        font-size: 1.3em;
+        font-style: italic;
+    }
+
+    .banner {
+        width: 100%;
+    }
+
+    .main-nav ul {
+        margin: 5%;
+    }
+
+    .main-nav li {
+        text-align: center;
+        width: 100%;
+        display: block;
+        margin: 40px 0;
+        box-sizing: border-box;
+    }
+
+    section.join {
+        background-color: #f4f4f4;
+        text-align: center;
+        padding: 30px 20px;
+        color: #4b4b4b;
+    }
+
+    .join h2 {
+        font-size: 24px;
+    }
+
+    .join p {
+        font-size: 1.1em;
+    }
+
+    form input {
+        margin: 20px 0;
+        padding: 10px 20px;
+        font-size: 20px;
+        border-radius: 28px;
+        border: 4px solid white;
+        width: 50%;
+    }
+
+    article h2 {
+        color: #F63232;
+        font-size: 34px;
+    }
+
+    article p {
+        line-height: 2.5em;
+        color: #4b4b4b;
+    }
+
+}
